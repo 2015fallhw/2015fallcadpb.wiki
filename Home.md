@@ -58,3 +58,13 @@ Welcome to the 2015fallcadpb wiki!
 <a href='http://2015fallhw.github.io/2015fallcadpb/user/40328242/'>40328242</a>
 <a href='http://2015fallhw.github.io/2015fallcadpb/user/40328245/'>40328245</a>
 <a href='http://2015fallhw.github.io/2015fallcadpb/user/49923230/'>49923230</a>
+
+期末考週缺席:
+
+40323219
+40323220
+40323224
+40323234
+40323238
+40323244
+40323249
